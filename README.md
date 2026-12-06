@@ -27,5 +27,5 @@ C2 = 1000 µF <br>
 
 
 ## Imagenes
-<img src="imagenes\pcb_fuente_simetrica.jpg" alt="pcb_fuente_simetrica" width="65%"><br>
-<img src="imagenes\pcb_fuente_simetrica_final.jpg" alt="pcb_fuente_simetrica_final" width="65%"><br>
+<img src="imagenes\pcb_fuente_simetrica.jpeg" alt="pcb_fuente_simetrica" width="65%"><br>
+<img src="imagenes\pcb_fuente_simetrica_final.jpeg" alt="pcb_fuente_simetrica_final" width="65%"><br>
